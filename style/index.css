@@ -1,0 +1,23 @@
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: rgb(117, 125, 128);
+    color: yellow;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    border: 1px solid #333;
+}
+
+.close-btn {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    cursor: pointer;
+}
+
+
+   
